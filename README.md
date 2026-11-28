@@ -1,5 +1,8 @@
 # 🚗 Smart Parking Lot System
 
+[![CI](https://github.com/anmolBan/SmartParkingLotSystem/actions/workflows/ci.yml/badge.svg)](https://github.com/anmolBan/SmartParkingLotSystem/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A robust, scalable backend API for managing multi-floor parking lots with support for different vehicle types, automated spot allocation, and concurrent operations.
 
 ## 📋 Table of Contents
@@ -480,7 +483,7 @@ SmartParkingLotSystem/
 
 ## 📝 License
 
-ISC
+[MIT](LICENSE) © Anmol Bansal
 
 ## 🤝 Contributing
 
